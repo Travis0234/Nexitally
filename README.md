@@ -49,7 +49,9 @@ NEXITALLY](https://nxonearth.com/signupbyemail.aspx?MemberCode=9b6eb72753fb4d898
 ### 📊 性能实测与分析
 
 #### 1. 晚高峰测速表现
-![测速实测](./image/nxspeedtest.png)
+![测速实测](https://www.duyaoss.com/uploaded/20261103_6ae8c6499c619.jpg)
+
+测速图来源：毒药（2026.11.02 晚测速，联通）
 
 #### 2. 流媒体解锁报告
 保障 **Disney Plus、Netflix、HBO Max、Bahamut** 等**几乎所有主流媒体平台解锁**，几乎实现全流媒体通杀。
