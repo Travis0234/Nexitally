@@ -4,7 +4,7 @@
 
 *[👉 点击此处：前往🥛 Nexitally 奶昔机场 官方注册地址](https://nxonearth.com/signupbyemail.aspx?MemberCode=9b6eb72753fb4d8985ea7c21dea03c1720260314211249)*
 
-*[👉 点击此处：前往🥛 Nexitally 奶昔机场 官方注册地址](https://dub.sh/2T7RxaI)*
+*[👉 点击此处：前往🥛 Nexitally 奶昔机场 官方注册地址](https://go.travisbreaker34.dpdns.org/nexitally)*
 
 ### 📝 我的博客
 
@@ -19,10 +19,10 @@
 
 
 ### 📖 品牌介绍
-* **官方名称：** [Nexitally (奶昔/佩奇）](https://dub.sh/2T7RxaI)
+* **官方名称：** [Nexitally (奶昔/佩奇）](https://go.travisbreaker34.dpdns.org/nexitally)
 * **官网：**[官网](https://nxonearth.com/signupbyemail.aspx?MemberCode=9b6eb72753fb4d8985ea7c21dea03c1720260314211249)
-* **邀请码：**[https://dub.sh/2T7RxaI](https://dub.sh/2T7RxaI) （感谢支持！）
-* **备用链接：**[备用链接](https://go.travisbreaker34.dpdns.org/nexitally)
+* **邀请码：**[邀请码](https://go.travisbreaker34.dpdns.org/nexitally) （感谢支持！）
+* **备用链接：**[备用链接](https://dub.sh/2T7RxaI)
 * **Telegram 频道：** [Telegram@nexitally_official](https://t.me/nexitally_official)
 * **行业地位：** 知名电报频道 **“前女友机场测评频道”** 常年稳居**一线第一名**
 * **博客评测：** [Nexitally 奶昔/佩奇 专线机场](https://travisblog.qzz.io/article/top-nexitally-proxy)
