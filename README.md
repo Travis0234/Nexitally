@@ -10,6 +10,8 @@
 
 **[Travis Blog — travisblog.qzz.io](https://travisblog.qzz.io/)**：机场详细评测、科普文章、TG 推荐都在这里，先看评测再选机场！
 
+🏆 **[机场排行榜](https://travisblog.qzz.io/article/airport-ranking)**｜💰 **[性价比机场汇总](https://travisblog.qzz.io/article/value-airports)**
+
 ## 🔰 更多机场推荐
 
 > [!TIP]
